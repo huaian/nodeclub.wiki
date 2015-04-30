@@ -1,0 +1,1 @@
+进一步使用命令：ps -aux | grep java，或者直接：ps -aux | grep pid 查看
